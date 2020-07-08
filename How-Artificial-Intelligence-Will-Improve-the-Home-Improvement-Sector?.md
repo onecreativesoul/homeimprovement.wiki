@@ -1,4 +1,4 @@
-
+![](https://images.pexels.com/photos/6069/grass-lawn-green-wooden-6069.jpg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940)
 According to a [report by Mckinsey Global Institute](https://www.mckinsey.com/industries/capital-projects-and-infrastructure/our-insights/reinventing-construction-through-a-productivity-revolution), “Construction is one of the largest sectors with around a worth of $10 trillion every year.” But the sector remains under digitized. Be it Retail, Healthcare, or manufacturing, every sector is adopting new technologies in order to help the business grow and surpass your competitors. 
 
 Ever imagined controlling your electrical appliances or home security devices with just a click of your mobile phone from anywhere you go or controlling your appliances through your voice. With the emergence of new technologies like machine learning and Artificial Intelligence, all this can turn into reality. Technology is helping mankind to improve their lifestyle and have a better standard of living. 
